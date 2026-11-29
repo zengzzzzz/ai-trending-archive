@@ -8,7 +8,7 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-11-28 (UTC+8)** · **94** projects archived · **94** new this month · **48** found today
+Updated: **2026-11-29 (UTC+8)** · **94** projects archived · **94** new this month · **47** found today
 
 [Monthly Archives](archived/README.md)
 
@@ -68,7 +68,7 @@ Updated: **2026-11-28 (UTC+8)** · **94** projects archived · **94** new this m
 * 【2026-11-20】[mrdbourke/pytorch-deep-learning](https://github.com/mrdbourke/pytorch-deep-learning) - Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.  
   `Jupyter Notebook` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/mrdbourke/pytorch-deep-learning?style=social)
 
-* 【2026-11-20】[mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.  
+* 【2026-11-20】[mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.  
   `Shell` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/mjmirza/app-store-compliance?style=social)
 
 * 【2026-11-20】[michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) - Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.  
