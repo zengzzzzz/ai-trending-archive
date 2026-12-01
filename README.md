@@ -8,13 +8,14 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-01 (UTC+8)** · **94** projects archived · **0** new this month · **0** found today
+Updated: **2026-12-02 (UTC+8)** · **95** projects archived · **1** new this month · **48** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
 
-No new projects this month.
+* 【2026-12-02】[chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) - 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 \| Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/chrisryugj/kordoc?style=social)
 
 <details>
 <summary>How it works, configuration, and running your own archive</summary>
