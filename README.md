@@ -8,11 +8,68 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-05 (UTC+8)** · **121** projects archived · **27** new this month · **34** found today
+Updated: **2026-12-06 (UTC+8)** · **140** projects archived · **46** new this month · **36** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-06】[yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) - Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & \<2 MB viewer.  
+  `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/yuan278501381/Tools3000?style=social)
+
+* 【2026-12-06】[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.  
+  `Unknown` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/VoltAgent/awesome-design-md?style=social)
+
+* 【2026-12-06】[unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.  
+  `Python` · LLMs & Generative AI, Vision, Speech & Multimodal AI · ![Stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social)
+
+* 【2026-12-06】[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) - One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/trailhq/Trail-Code?style=social)
+
+* 【2026-12-06】[ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.  
+  `Go` · LLMs & Generative AI, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/ollama/ollama?style=social)
+
+* 【2026-12-06】[Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.  
+  `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Niko1221/Strata?style=social)
+
+* 【2026-12-06】[mksglu/context-mode](https://github.com/mksglu/context-mode) - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/mksglu/context-mode?style=social)
+
+* 【2026-12-06】[lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) - TokenSpeed is a speed-of-light LLM inference engine.  
+  `Python` · LLMs & Generative AI, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/lightseekorg/tokenspeed?style=social)
+
+* 【2026-12-06】[langfuse/langfuse](https://github.com/langfuse/langfuse) - 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social)
+
+* 【2026-12-06】[karpathy/autoresearch](https://github.com/karpathy/autoresearch) - AI agents running research on single-GPU nanochat training automatically  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/karpathy/autoresearch?style=social)
+
+* 【2026-12-06】[jundot/omlx](https://github.com/jundot/omlx) - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar  
+  `Python` · LLMs & Generative AI, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/jundot/omlx?style=social)
+
+* 【2026-12-06】[Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/Jakeschincariol/instagram-agent-skill?style=social)
+
+* 【2026-12-06】[Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) - Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.  
+  `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/Helldez/BigMoeOnEdge?style=social)
+
+* 【2026-12-06】[GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp) - Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/GTAI-1/flow-mcp?style=social)
+
+* 【2026-12-06】[duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) - 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.  
+  `C` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/duixcom/Duix-Avatar?style=social)
+
+* 【2026-12-06】[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) - 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/datawhalechina/hello-agents?style=social)
+
+* 【2026-12-06】[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/ayghri/i-have-adhd?style=social)
+
+* 【2026-12-06】[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Alishahryar1/free-claude-code?style=social)
+
+* 【2026-12-06】[AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) - Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-obsidian?style=social)
 
 * 【2026-12-05】[WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) - The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/WhiteTowerAI/ohmygame?style=social)

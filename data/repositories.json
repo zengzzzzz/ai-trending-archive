@@ -112,29 +112,23 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16143,
-      "forks": 1846,
-      "period_stars": 490,
+      "stars": 16819,
+      "forks": 1931,
+      "period_stars": 261,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 11,
-          "period_stars": 490
-        },
-        {
           "language": "typescript",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 490
+          "rank": 11,
+          "period_stars": 261
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     "openvinotoolkit/openvino": {
       "name": "openvinotoolkit/openvino",
@@ -191,9 +185,9 @@
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 316740,
-      "forks": 46383,
-      "period_stars": 729,
+      "stars": 317285,
+      "forks": 46475,
+      "period_stars": 570,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -202,12 +196,12 @@
         {
           "language": "javascript",
           "period": "daily",
-          "rank": 6,
-          "period_stars": 729
+          "rank": 3,
+          "period_stars": 570
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "n8n-io/n8n": {
       "name": "n8n-io/n8n",
@@ -450,9 +444,9 @@
       "url": "https://github.com/ethanplusai/sellbird",
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
-      "stars": 8402,
-      "forks": 1766,
-      "period_stars": 291,
+      "stars": 8627,
+      "forks": 1814,
+      "period_stars": 182,
       "categories": [
         "LLMs & Generative AI"
       ],
@@ -460,12 +454,12 @@
         {
           "language": "python",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 291
+          "rank": 7,
+          "period_stars": 182
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "colbymchenry/codegraph": {
       "name": "colbymchenry/codegraph",
@@ -517,9 +511,9 @@
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "language": "TypeScript",
-      "stars": 21491,
-      "forks": 1980,
-      "period_stars": 237,
+      "stars": 25202,
+      "forks": 2272,
+      "period_stars": 225,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -529,11 +523,11 @@
           "language": "typescript",
           "period": "daily",
           "rank": 13,
-          "period_stars": 237
+          "period_stars": 225
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-06"
     },
     "dream-num/univer": {
       "name": "dream-num/univer",
@@ -918,9 +912,9 @@
       "url": "https://github.com/microsoft/BitNet",
       "description": "Official inference framework for 1-bit LLMs",
       "language": "C++",
-      "stars": 42608,
-      "forks": 4028,
-      "period_stars": 12,
+      "stars": 42706,
+      "forks": 4043,
+      "period_stars": 19,
       "categories": [
         "LLMs & Generative AI"
       ],
@@ -928,12 +922,12 @@
         {
           "language": "c++",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 12
+          "rank": 7,
+          "period_stars": 19
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     "tensorflow/tensorflow": {
       "name": "tensorflow/tensorflow",
@@ -962,23 +956,29 @@
       "url": "https://github.com/ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
-      "stars": 135659,
-      "forks": 25764,
-      "period_stars": 306,
+      "stars": 137761,
+      "forks": 26695,
+      "period_stars": 173,
       "categories": [
         "LLMs & Generative AI",
         "Retrieval, Vectors & Model Infrastructure"
       ],
       "sources": [
         {
-          "language": "c++",
+          "language": "all",
           "period": "daily",
           "rank": 7,
-          "period_stars": 306
+          "period_stars": 173
+        },
+        {
+          "language": "c++",
+          "period": "daily",
+          "rank": 3,
+          "period_stars": 173
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-06"
     },
     "saladday/cc-switch-cli": {
       "name": "SaladDay/cc-switch-cli",
@@ -1031,9 +1031,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 54256,
-      "forks": 4488,
-      "period_stars": 622,
+      "stars": 58400,
+      "forks": 4646,
+      "period_stars": 156,
       "categories": [
         "LLMs & Generative AI"
       ],
@@ -1041,12 +1041,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 622
+          "rank": 1,
+          "period_stars": 156
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-06"
     },
     "tencent/loopforge": {
       "name": "Tencent/LoopForge",
@@ -1998,9 +1998,9 @@
       "url": "https://github.com/multica-ai/multica",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
-      "stars": 59209,
-      "forks": 7795,
-      "period_stars": 197,
+      "stars": 59266,
+      "forks": 7802,
+      "period_stars": 77,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2008,12 +2008,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 7,
-          "period_stars": 197
+          "rank": 16,
+          "period_stars": 77
         }
       ],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "gastownhall/beads": {
       "name": "gastownhall/beads",
@@ -2198,9 +2198,9 @@
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 31525,
-      "forks": 2616,
-      "period_stars": 66,
+      "stars": 32171,
+      "forks": 2736,
+      "period_stars": 499,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2208,27 +2208,27 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 8,
-          "period_stars": 66
+          "rank": 1,
+          "period_stars": 499
         },
         {
           "language": "typescript",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 66
+          "rank": 1,
+          "period_stars": 499
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "chromedevtools/chrome-devtools-mcp": {
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 60721,
-      "forks": 4948,
-      "period_stars": 158,
+      "stars": 61108,
+      "forks": 5053,
+      "period_stars": 345,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2236,46 +2236,40 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 10,
-          "period_stars": 158
+          "rank": 12,
+          "period_stars": 345
         },
         {
           "language": "typescript",
           "period": "daily",
           "rank": 4,
-          "period_stars": 158
+          "period_stars": 345
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "tauricresearch/tradingagents": {
       "name": "TauricResearch/TradingAgents",
       "url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stars": 125339,
-      "forks": 23968,
-      "period_stars": 215,
+      "stars": 125507,
+      "forks": 24014,
+      "period_stars": 641,
       "categories": [
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 11,
-          "period_stars": 215
-        },
-        {
           "language": "typescript",
           "period": "daily",
-          "rank": 5,
-          "period_stars": 215
+          "rank": 7,
+          "period_stars": 641
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "weave-os/router": {
       "name": "weave-os/router",
@@ -2462,31 +2456,37 @@
       "url": "https://github.com/figma/mcp-server-guide",
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
-      "stars": 2275,
-      "forks": 229,
-      "period_stars": 7,
+      "stars": 2454,
+      "forks": 309,
+      "period_stars": 14,
       "categories": [
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
+          "language": "all",
+          "period": "daily",
+          "rank": 11,
+          "period_stars": 14
+        },
+        {
           "language": "python",
           "period": "daily",
-          "rank": 7,
-          "period_stars": 7
+          "rank": 4,
+          "period_stars": 14
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 158915,
-      "forks": 16740,
-      "period_stars": 611,
+      "stars": 159593,
+      "forks": 16794,
+      "period_stars": 558,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2494,12 +2494,12 @@
         {
           "language": "python",
           "period": "daily",
-          "rank": 8,
-          "period_stars": 611
+          "rank": 14,
+          "period_stars": 558
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "usestrix/strix": {
       "name": "usestrix/strix",
@@ -2618,9 +2618,9 @@
       "url": "https://github.com/conductor-oss/conductor",
       "description": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents",
       "language": "Java",
-      "stars": 32532,
-      "forks": 1095,
-      "period_stars": 4,
+      "stars": 32535,
+      "forks": 1098,
+      "period_stars": 9,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2628,12 +2628,12 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 10,
-          "period_stars": 4
+          "rank": 5,
+          "period_stars": 9
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "jeecgboot/jeecgboot": {
       "name": "jeecgboot/JeecgBoot",
@@ -2663,32 +2663,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 157111,
-      "forks": 10105,
-      "period_stars": 2327,
-      "categories": [
-        "LLMs & Generative AI",
-        "AI Agents & Developer Tools"
-      ],
-      "sources": [
-        {
-          "language": "typescript",
-          "period": "daily",
-          "rank": 7,
-          "period_stars": 2327
-        }
-      ],
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    "flyhero/antumi": {
-      "name": "flyhero/antumi",
-      "url": "https://github.com/flyhero/antumi",
-      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
-      "language": "TypeScript",
-      "stars": 915,
-      "forks": 128,
-      "period_stars": 151,
+      "stars": 158897,
+      "forks": 10253,
+      "period_stars": 1858,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -2698,20 +2675,43 @@
           "language": "typescript",
           "period": "daily",
           "rank": 12,
-          "period_stars": 151
+          "period_stars": 1858
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
+    },
+    "flyhero/antumi": {
+      "name": "flyhero/antumi",
+      "url": "https://github.com/flyhero/antumi",
+      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "language": "TypeScript",
+      "stars": 953,
+      "forks": 134,
+      "period_stars": 51,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "typescript",
+          "period": "daily",
+          "rank": 8,
+          "period_stars": 51
+        }
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06"
     },
     "hao0321/editkin": {
       "name": "Hao0321/Editkin",
       "url": "https://github.com/Hao0321/Editkin",
       "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
       "language": "TypeScript",
-      "stars": 800,
-      "forks": 103,
-      "period_stars": 133,
+      "stars": 1102,
+      "forks": 144,
+      "period_stars": 219,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2720,11 +2720,11 @@
           "language": "typescript",
           "period": "daily",
           "rank": 14,
-          "period_stars": 133
+          "period_stars": 219
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "deepcoldy/botmux": {
       "name": "deepcoldy/botmux",
@@ -2770,6 +2770,457 @@
       ],
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05"
+    },
+    "jundot/omlx": {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24569,
+      "forks": 2364,
+      "period_stars": 81,
+      "categories": [
+        "LLMs & Generative AI",
+        "Retrieval, Vectors & Model Infrastructure"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 2,
+          "period_stars": 81
+        },
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 1,
+          "period_stars": 81
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "unslothai/unsloth": {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81354,
+      "forks": 7684,
+      "period_stars": 181,
+      "categories": [
+        "LLMs & Generative AI",
+        "Vision, Speech & Multimodal AI"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 3,
+          "period_stars": 181
+        },
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 2,
+          "period_stars": 181
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "niko1221/strata": {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 52374,
+      "forks": 6063,
+      "period_stars": 804,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 6,
+          "period_stars": 804
+        },
+        {
+          "language": "c++",
+          "period": "daily",
+          "rank": 2,
+          "period_stars": 804
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "alishahryar1/free-claude-code": {
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 77540,
+      "forks": 12115,
+      "period_stars": 397,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 10,
+          "period_stars": 397
+        },
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 3,
+          "period_stars": 397
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "voltagent/awesome-design-md": {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Unknown",
+      "stars": 135205,
+      "forks": 14853,
+      "period_stars": 1600,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 13,
+          "period_stars": 1600
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "ollama/ollama": {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "stars": 189302,
+      "forks": 19430,
+      "period_stars": 157,
+      "categories": [
+        "LLMs & Generative AI",
+        "Retrieval, Vectors & Model Infrastructure"
+      ],
+      "sources": [
+        {
+          "language": "go",
+          "period": "daily",
+          "rank": 7,
+          "period_stars": 157
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "karpathy/autoresearch": {
+      "name": "karpathy/autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "language": "Python",
+      "stars": 101461,
+      "forks": 13889,
+      "period_stars": 277,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 8,
+          "period_stars": 277
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "lightseekorg/tokenspeed": {
+      "name": "lightseekorg/tokenspeed",
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "description": "TokenSpeed is a speed-of-light LLM inference engine.",
+      "language": "Python",
+      "stars": 3031,
+      "forks": 446,
+      "period_stars": 9,
+      "categories": [
+        "LLMs & Generative AI",
+        "Retrieval, Vectors & Model Infrastructure"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 9,
+          "period_stars": 9
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "ayghri/i-have-adhd": {
+      "name": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "language": "Python",
+      "stars": 64742,
+      "forks": 3807,
+      "period_stars": 349,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 10,
+          "period_stars": 349
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "agricidaniel/claude-obsidian": {
+      "name": "AgriciDaniel/claude-obsidian",
+      "url": "https://github.com/AgriciDaniel/claude-obsidian",
+      "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
+      "language": "Python",
+      "stars": 16985,
+      "forks": 1658,
+      "period_stars": 30,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 11,
+          "period_stars": 30
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "datawhalechina/hello-agents": {
+      "name": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "language": "Python",
+      "stars": 88798,
+      "forks": 11106,
+      "period_stars": 74,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 12,
+          "period_stars": 74
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "jakeschincariol/instagram-agent-skill": {
+      "name": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "language": "Python",
+      "stars": 12278,
+      "forks": 1908,
+      "period_stars": 159,
+      "categories": [
+        "LLMs & Generative AI"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 13,
+          "period_stars": 159
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "mksglu/context-mode": {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 34881,
+      "forks": 2412,
+      "period_stars": 70,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "javascript",
+          "period": "daily",
+          "rank": 1,
+          "period_stars": 70
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "duixcom/duix-avatar": {
+      "name": "duixcom/Duix-Avatar",
+      "url": "https://github.com/duixcom/Duix-Avatar",
+      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
+      "language": "C",
+      "stars": 16566,
+      "forks": 2830,
+      "period_stars": 6,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "c",
+          "period": "daily",
+          "rank": 11,
+          "period_stars": 6
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "yuan278501381/tools3000": {
+      "name": "yuan278501381/Tools3000",
+      "url": "https://github.com/yuan278501381/Tools3000",
+      "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
+      "language": "C++",
+      "stars": 653,
+      "forks": 54,
+      "period_stars": 28,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "c++",
+          "period": "daily",
+          "rank": 6,
+          "period_stars": 28
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "helldez/bigmoeonedge": {
+      "name": "Helldez/BigMoeOnEdge",
+      "url": "https://github.com/Helldez/BigMoeOnEdge",
+      "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
+      "language": "C++",
+      "stars": 1410,
+      "forks": 146,
+      "period_stars": 48,
+      "categories": [
+        "LLMs & Generative AI"
+      ],
+      "sources": [
+        {
+          "language": "c++",
+          "period": "daily",
+          "rank": 8,
+          "period_stars": 48
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "gtai-1/flow-mcp": {
+      "name": "GTAI-1/flow-mcp",
+      "url": "https://github.com/GTAI-1/flow-mcp",
+      "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.",
+      "language": "TypeScript",
+      "stars": 1038,
+      "forks": 342,
+      "period_stars": 35,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "typescript",
+          "period": "daily",
+          "rank": 9,
+          "period_stars": 35
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "trailhq/trail-code": {
+      "name": "trailhq/Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+      "language": "TypeScript",
+      "stars": 11654,
+      "forks": 1046,
+      "period_stars": 18,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "typescript",
+          "period": "daily",
+          "rank": 10,
+          "period_stars": 18
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    "langfuse/langfuse": {
+      "name": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+      "language": "TypeScript",
+      "stars": 38260,
+      "forks": 4397,
+      "period_stars": 24,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "typescript",
+          "period": "daily",
+          "rank": 15,
+          "period_stars": 24
+        }
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     }
   }
 }
