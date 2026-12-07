@@ -8,11 +8,56 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-06 (UTC+8)** · **140** projects archived · **46** new this month · **36** found today
+Updated: **2026-12-07 (UTC+8)** · **155** projects archived · **61** new this month · **32** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-07】[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) - Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/WorldFlowAI/everything-claude-code?style=social)
+
+* 【2026-12-07】[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) - The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/PurpleDoubleD/locally-uncensored?style=social)
+
+* 【2026-12-07】[openclaw/openclaw](https://github.com/openclaw/openclaw) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/openclaw/openclaw?style=social)
+
+* 【2026-12-07】[ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm) - Run LLMs with MLX  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/ml-explore/mlx-lm?style=social)
+
+* 【2026-12-07】[kubeflow/trainer](https://github.com/kubeflow/trainer) - Distributed AI Model Training and LLM Fine-Tuning on Kubernetes  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/kubeflow/trainer?style=social)
+
+* 【2026-12-07】[krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) - Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/krillinai/OpenCreator?style=social)
+
+* 【2026-12-07】[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website into CLI & Use your logged-in browser by AI agent.  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/jackwener/OpenCLI?style=social)
+
+* 【2026-12-07】[elizaOS/eliza](https://github.com/elizaOS/eliza) - Open source agentic operating system  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/elizaOS/eliza?style=social)
+
+* 【2026-12-07】[dataease/SQLBot](https://github.com/dataease/SQLBot) - 🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG.  
+  `JavaScript` · LLMs & Generative AI, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/dataease/SQLBot?style=social)
+
+* 【2026-12-07】[DamRsn/NeuralNote](https://github.com/DamRsn/NeuralNote) - Audio Plugin for Audio to MIDI transcription using deep learning.  
+  `C++` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/DamRsn/NeuralNote?style=social)
+
+* 【2026-12-07】[CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - The free coding agent  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/CodebuffAI/freebuff?style=social)
+
+* 【2026-12-07】[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/cheaper-inference/OmniRoute?style=social)
+
+* 【2026-12-07】[ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=social)
+
+* 【2026-12-07】[Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/Armur-Ai/Pentest-Swarm-AI?style=social)
+
+* 【2026-12-07】[apache/doris](https://github.com/apache/doris) - Apache Doris is a real-time analytics and hybrid search database for AI agents.  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/apache/doris?style=social)
 
 * 【2026-12-06】[yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) - Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & \<2 MB viewer.  
   `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/yuan278501381/Tools3000?style=social)
