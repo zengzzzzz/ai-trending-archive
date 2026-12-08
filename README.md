@@ -8,11 +8,59 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-07 (UTC+8)** · **155** projects archived · **61** new this month · **32** found today
+Updated: **2026-12-08 (UTC+8)** · **171** projects archived · **77** new this month · **29** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-08】[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/ZhuLinsen/daily_stock_analysis?style=social)
+
+* 【2026-12-08】[yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social)
+
+* 【2026-12-08】[virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) - An AI Hedge Fund Team  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/virattt/ai-hedge-fund?style=social)
+
+* 【2026-12-08】[vercel/ai](https://github.com/vercel/ai) - The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/vercel/ai?style=social)
+
+* 【2026-12-08】[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/sickn33/agentic-awesome-skills?style=social)
+
+* 【2026-12-08】[ruvnet/ruflo](https://github.com/ruvnet/ruflo) - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/ruvnet/ruflo?style=social)
+
+* 【2026-12-08】[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) - Learn AI Engineering! Learn it. Build it. Ship it for others.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/rohitg00/ai-engineering-from-scratch?style=social)
+
+* 【2026-12-08】[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=social)
+
+* 【2026-12-08】[nrwl/nx](https://github.com/nrwl/nx) - The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/nrwl/nx?style=social)
+
+* 【2026-12-08】[logto-io/logto](https://github.com/logto-io/logto) - 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/logto-io/logto?style=social)
+
+* 【2026-12-08】[langbot-app/LangBot](https://github.com/langbot-app/LangBot) - Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/langbot-app/LangBot?style=social)
+
+* 【2026-12-08】[koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)
+
+* 【2026-12-08】[jamiepine/voicebox](https://github.com/jamiepine/voicebox) - The open-source AI voice studio. Clone, dictate, create.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/jamiepine/voicebox?style=social)
+
+* 【2026-12-08】[expo/skills](https://github.com/expo/skills) - A collection of AI agent skills for working with Expo projects and Expo Application Services  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/expo/skills?style=social)
+
+* 【2026-12-08】[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.  
+  `C` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/DeusData/codebase-memory-mcp?style=social)
+
+* 【2026-12-08】[cactus-compute/cactus](https://github.com/cactus-compute/cactus) - Sub-50mb agentic, voice and vision intelligence for consumer devices.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/cactus-compute/cactus?style=social)
 
 * 【2026-12-07】[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) - Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development  
   `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/WorldFlowAI/everything-claude-code?style=social)
@@ -32,8 +80,8 @@ Updated: **2026-12-07 (UTC+8)** · **155** projects archived · **61** new this 
 * 【2026-12-07】[krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) - Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/krillinai/OpenCreator?style=social)
 
-* 【2026-12-07】[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website into CLI & Use your logged-in browser by AI agent.  
-  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/jackwener/OpenCLI?style=social)
+* 【2026-12-07】[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/jackwener/OpenCLI?style=social)
 
 * 【2026-12-07】[elizaOS/eliza](https://github.com/elizaOS/eliza) - Open source agentic operating system  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/elizaOS/eliza?style=social)
