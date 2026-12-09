@@ -8,11 +8,83 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-08 (UTC+8)** · **171** projects archived · **77** new this month · **29** found today
+Updated: **2026-12-09 (UTC+8)** · **195** projects archived · **101** new this month · **48** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-09】[zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) - Jetbrains Claude Code and Codex GUI Plugin  
+  `Java` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/zhukunpenglinyutong/jetbrains-cc-gui?style=social)
+
+* 【2026-12-09】[YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！  
+  `Java` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/YunaiV/ruoyi-vue-pro?style=social)
+
+* 【2026-12-09】[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) - ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.  
+  `CSS` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/XiaomingX/ai-money-maker-handbook?style=social)
+
+* 【2026-12-09】[volcengine/OpenViking](https://github.com/volcengine/OpenViking) - Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.  
+  `Python` · AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/volcengine/OpenViking?style=social)
+
+* 【2026-12-09】[Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Usagi-org/ai-goofish-monitor?style=social)
+
+* 【2026-12-09】[opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/opendataloader-project/opendataloader-pdf?style=social)
+
+* 【2026-12-09】[openai/codex-security](https://github.com/openai/codex-security) - OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/openai/codex-security?style=social)
+
+* 【2026-12-09】[netbirdio/netbird](https://github.com/netbirdio/netbird) - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social)
+
+* 【2026-12-09】[monid-ai/monid](https://github.com/monid-ai/monid) - Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/monid-ai/monid?style=social)
+
+* 【2026-12-09】[milvus-io/milvus](https://github.com/milvus-io/milvus) - Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search  
+  `Go` · Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social)
+
+* 【2026-12-09】[maximhq/bifrost](https://github.com/maximhq/bifrost) - Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/maximhq/bifrost?style=social)
+
+* 【2026-12-09】[lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates without reflashing.  
+  `C` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/lvgl/lvgl?style=social)
+
+* 【2026-12-09】[livekit/livekit](https://github.com/livekit/livekit) - End-to-end realtime stack for connecting humans and AI  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/livekit/livekit?style=social)
+
+* 【2026-12-09】[LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools, Vision, Speech & Multimodal AI · ![Stars](https://img.shields.io/github/stars/LibreChat-AI/LibreChat?style=social)
+
+* 【2026-12-09】[infiniflow/ragflow](https://github.com/infiniflow/ragflow) - RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.  
+  `Go` · Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=social)
+
+* 【2026-12-09】[github/copilot-cli](https://github.com/github/copilot-cli) - GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/github/copilot-cli?style=social)
+
+* 【2026-12-09】[ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) - Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.  
+  `Java` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/ghorbelhamdi/buddy-android?style=social)
+
+* 【2026-12-09】[Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) - Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Gentleman-Programming/gentle-ai?style=social)
+
+* 【2026-12-09】[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) - Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a \`genoffice\` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/genspark-ai/genoffice?style=social)
+
+* 【2026-12-09】[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) - MCP Server for Computer Use in Windows  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/CursorTouch/Windows-MCP?style=social)
+
+* 【2026-12-09】[charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all 💘  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/charmbracelet/crush?style=social)
+
+* 【2026-12-09】[BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) - Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/BytePioneer-AI/codex-host?style=social)
+
+* 【2026-12-09】[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/bilawalsidhu/gods-eye-view?style=social)
+
+* 【2026-12-09】[agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael) - A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents  
+  `TypeScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/agentvivekkumar/dontbemichael?style=social)
 
 * 【2026-12-08】[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.  
   `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/ZhuLinsen/daily_stock_analysis?style=social)
