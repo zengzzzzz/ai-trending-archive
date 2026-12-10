@@ -8,11 +8,77 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-09 (UTC+8)** · **195** projects archived · **101** new this month · **48** found today
+Updated: **2026-12-10 (UTC+8)** · **217** projects archived · **123** new this month · **43** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-10】[open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) - The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social)
+
+* 【2026-12-10】[nightly-labs/openbot](https://github.com/nightly-labs/openbot) - A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/nightly-labs/openbot?style=social)
+
+* 【2026-12-10】[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/MiniMax-AI/minimax-code?style=social)
+
+* 【2026-12-10】[majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) - Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/majidmanzarpour/threejs-game-skills?style=social)
+
+* 【2026-12-10】[LingCore/WinShun](https://github.com/LingCore/WinShun) - Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.  
+  `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/LingCore/WinShun?style=social)
+
+* 【2026-12-10】[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) - The batteries-included agent harness.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/langchain-ai/deepagents?style=social)
+
+* 【2026-12-10】[JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere) - llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (temp=1): 340TPS (5.9K prefill) at 100k depth on qwen4 35a3b; 120+ tok/s at 100k depth for qwen 27b; Supports low memory (12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth  
+  `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/JakeATX/llamAmpere?style=social)
+
+* 【2026-12-10】[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) - 🪓 An orchestration engine for background tasks, AI agents, and durable workflows  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social)
+
+* 【2026-12-10】[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Graphify-Labs/graphify?style=social)
+
+* 【2026-12-10】[grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/grafana/mcp-grafana?style=social)
+
+* 【2026-12-10】[google/ax](https://github.com/google/ax) - Agent Executor (AX) is Google's open agentic orchestration runtime  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/google/ax?style=social)
+
+* 【2026-12-10】[google/artemis](https://github.com/google/artemis) - ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/google/artemis?style=social)
+
+* 【2026-12-10】[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) - Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。  
+  `JavaScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/freestylefly/awesome-gpt-image-2?style=social)
+
+* 【2026-12-10】[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) - Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/forcedotcom/sf-skills?style=social)
+
+* 【2026-12-10】[elie222/inbox-zero](https://github.com/elie222/inbox-zero) - The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/elie222/inbox-zero?style=social)
+
+* 【2026-12-10】[bex-co/bex](https://github.com/bex-co/bex) - The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/bex-co/bex?style=social)
+
+* 【2026-12-10】[Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) - An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Bennettxai/FounderOS?style=social)
+
+* 【2026-12-10】[Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) - Framework for AI agents to build and maintain a digital brain through Obsidian wiki \| Memory System for Agents  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Ar9av/obsidian-wiki?style=social)
+
+* 【2026-12-10】[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/apify/apify-mcp-server?style=social)
+
+* 【2026-12-10】[antirez/ds4](https://github.com/antirez/ds4) - DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm  
+  `C` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/antirez/ds4?style=social)
+
+* 【2026-12-10】[anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) - A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/anthropics/claude-quickstarts?style=social)
+
+* 【2026-12-10】[anthropics/claude-code](https://github.com/anthropics/claude-code) - Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/anthropics/claude-code?style=social)
 
 * 【2026-12-09】[zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) - Jetbrains Claude Code and Codex GUI Plugin  
   `Java` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/zhukunpenglinyutong/jetbrains-cc-gui?style=social)
@@ -116,7 +182,7 @@ Updated: **2026-12-09 (UTC+8)** · **195** projects archived · **101** new this
 * 【2026-12-08】[logto-io/logto](https://github.com/logto-io/logto) - 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/logto-io/logto?style=social)
 
-* 【2026-12-08】[langbot-app/LangBot](https://github.com/langbot-app/LangBot) - Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow  
+* 【2026-12-08】[langbot-app/LangBot](https://github.com/langbot-app/LangBot) - Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica  
   `Python` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/langbot-app/LangBot?style=social)
 
 * 【2026-12-08】[koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.  
