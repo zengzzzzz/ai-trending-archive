@@ -8,11 +8,62 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-10 (UTC+8)** · **217** projects archived · **123** new this month · **43** found today
+Updated: **2026-12-11 (UTC+8)** · **234** projects archived · **140** new this month · **42** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-11】[yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/yetone/magpie?style=social)
+
+* 【2026-12-11】[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) - A framework for efficient model inference with omni-modality models  
+  `Python` · Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/vllm-project/vllm-omni?style=social)
+
+* 【2026-12-11】[usemoss/moss](https://github.com/usemoss/moss) - Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.  
+  `Python` · LLMs & Generative AI, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/usemoss/moss?style=social)
+
+* 【2026-12-11】[tiagozip/cap](https://github.com/tiagozip/cap) - The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/tiagozip/cap?style=social)
+
+* 【2026-12-11】[opencv/opencv](https://github.com/opencv/opencv) - Open Source Computer Vision Library  
+  `C++` · Vision, Speech & Multimodal AI · ![Stars](https://img.shields.io/github/stars/opencv/opencv?style=social)
+
+* 【2026-12-11】[netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) - Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/netease-youdao/LobsterAI?style=social)
+
+* 【2026-12-11】[modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) - A community driven registry service for Model Context Protocol (MCP) servers.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/modelcontextprotocol/registry?style=social)
+
+* 【2026-12-11】[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=social)
+
+* 【2026-12-11】[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) - Build resilient agents.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social)
+
+* 【2026-12-11】[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/KKKKhazix/khazix-skills?style=social)
+
+* 【2026-12-11】[Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) - Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=social)
+
+* 【2026-12-11】[garrytan/gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/garrytan/gstack?style=social)
+
+* 【2026-12-11】[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/ComposioHQ/awesome-claude-skills?style=social)
+
+* 【2026-12-11】[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/citrolabs/ego-lite?style=social)
+
+* 【2026-12-11】[can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/can1357/oh-my-pi?style=social)
+
+* 【2026-12-11】[browser-use/video-use](https://github.com/browser-use/video-use) - Edit videos with coding agents  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/browser-use/video-use?style=social)
+
+* 【2026-12-11】[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/BaaRai/ARTEX?style=social)
 
 * 【2026-12-10】[open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) - The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.  
   `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social)
@@ -182,7 +233,7 @@ Updated: **2026-12-10 (UTC+8)** · **217** projects archived · **123** new this
 * 【2026-12-08】[logto-io/logto](https://github.com/logto-io/logto) - 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/logto-io/logto?style=social)
 
-* 【2026-12-08】[langbot-app/LangBot](https://github.com/langbot-app/LangBot) - Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica  
+* 【2026-12-08】[langbot-app/LangBot](https://github.com/langbot-app/LangBot) - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica  
   `Python` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/langbot-app/LangBot?style=social)
 
 * 【2026-12-08】[koala73/worldmonitor](https://github.com/koala73/worldmonitor) - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.  
