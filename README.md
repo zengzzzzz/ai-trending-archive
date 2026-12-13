@@ -8,11 +8,68 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-12 (UTC+8)** · **251** projects archived · **157** new this month · **43** found today
+Updated: **2026-12-13 (UTC+8)** · **270** projects archived · **176** new this month · **39** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-13】[vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) - Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/vshulcz/deja-vu?style=social)
+
+* 【2026-12-13】[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG  
+  `Python` · Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/VectifyAI/PageIndex?style=social)
+
+* 【2026-12-13】[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) - 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.  
+  `TypeScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/tashfeenahmed/freellmapi?style=social)
+
+* 【2026-12-13】[simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) - Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 \| A research workbench for China A-shares, US and HK stocks.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/simonlin1212/Vibe-Research?style=social)
+
+* 【2026-12-13】[orailnoor/cross-platform-llm-client](https://github.com/orailnoor/cross-platform-llm-client) - A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.  
+  `C++` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/orailnoor/cross-platform-llm-client?style=social)
+
+* 【2026-12-13】[openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry) - BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/openbkn-ai/bkn-foundry?style=social)
+
+* 【2026-12-13】[openai/skills](https://github.com/openai/skills) - Skills Catalog for Codex  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/openai/skills?style=social)
+
+* 【2026-12-13】[neomjs/neo](https://github.com/neomjs/neo) - Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Active Hybrid GraphRAG, DreamService, and self-healing loops.  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/neomjs/neo?style=social)
+
+* 【2026-12-13】[mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) - Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/mostlygeek/llama-swap?style=social)
+
+* 【2026-12-13】[KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) - The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/KnockOutEZ/wigolo?style=social)
+
+* 【2026-12-13】[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/KeygraphHQ/shannon?style=social)
+
+* 【2026-12-13】[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) - llama.cpp fork with additional SOTA quants and improved performance  
+  `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/ikawrakow/ik_llama.cpp?style=social)
+
+* 【2026-12-13】[huggingface/trl](https://github.com/huggingface/trl) - Train transformer language models with reinforcement learning.  
+  `Python` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/huggingface/trl?style=social)
+
+* 【2026-12-13】[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=social)
+
+* 【2026-12-13】[google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) - Cross-platform, customizable ML solutions for live and streaming media.  
+  `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/google-ai-edge/mediapipe?style=social)
+
+* 【2026-12-13】[freriadoc/Avalon](https://github.com/freriadoc/Avalon) - Fast llama.cpp fork for MoE models on one consumer GPU, experts in RAM: Qwen3.8-Flash-Next (98 t/s on an RX 7900 XT) and Qwen4-35B-A3B (151 t/s on an RX 7900 XT, 120 t/s on a 12 GB RTX 4070)  
+  `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/freriadoc/Avalon?style=social)
+
+* 【2026-12-13】[DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) - 🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/DouyinFE/semi-design?style=social)
+
+* 【2026-12-13】[Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) - Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Crosstalk-Solutions/project-nomad?style=social)
+
+* 【2026-12-13】[Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) - GUI for a Vocal Remover that uses Deep Neural Networks.  
+  `Python` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/Anjok07/ultimatevocalremovergui?style=social)
 
 * 【2026-12-12】[wpsec/ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) - AI 自主渗透测试系统｜百度“agent+”攻防挑战赛冠军项目 作者已停止维护该项目，仓库保存了最后一版源码，分支为：artex-native-backup。Docker 镜像与预编译 Release 均已不可用，请按照下方说明从源码在本地构建容器并运行，当前为ARTEX-Pro迭代版。  
   `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/wpsec/ARTEX-Pro?style=social)
