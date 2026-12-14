@@ -8,11 +8,50 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-13 (UTC+8)** · **270** projects archived · **176** new this month · **39** found today
+Updated: **2026-12-14 (UTC+8)** · **283** projects archived · **189** new this month · **32** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-14】[pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) - A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.  
+  `JavaScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
+
+* 【2026-12-14】[nyosegawa/speech.cpp](https://github.com/nyosegawa/speech.cpp) - Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.  
+  `C++` · Vision, Speech & Multimodal AI · ![Stars](https://img.shields.io/github/stars/nyosegawa/speech.cpp?style=social)
+
+* 【2026-12-14】[nexmoe/VidBee](https://github.com/nexmoe/VidBee) - Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/nexmoe/VidBee?style=social)
+
+* 【2026-12-14】[mw00/project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.  
+  `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/mw00/project-maya?style=social)
+
+* 【2026-12-14】[mudler/LocalAI](https://github.com/mudler/LocalAI) - LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/mudler/LocalAI?style=social)
+
+* 【2026-12-14】[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/microsoft/TokenEconomizer?style=social)
+
+* 【2026-12-14】[kubeflow/pipelines](https://github.com/kubeflow/pipelines) - Machine Learning Pipelines for Kubeflow  
+  `Go` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/kubeflow/pipelines?style=social)
+
+* 【2026-12-14】[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) - Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/Jakeschincariol/youtube-agent-skill?style=social)
+
+* 【2026-12-14】[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) - Design physical products with AI  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/earthtojake/text-to-cad?style=social)
+
+* 【2026-12-14】[callstack/agent-device](https://github.com/callstack/agent-device) - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/callstack/agent-device?style=social)
+
+* 【2026-12-14】[arjun988/blender-skills](https://github.com/arjun988/blender-skills) - 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -\> MCP-powered production pipeline from blockout to engine export.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/arjun988/blender-skills?style=social)
+
+* 【2026-12-14】[ANDRETRIPOL/OpenGhost](https://github.com/ANDRETRIPOL/OpenGhost) - Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains.  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/ANDRETRIPOL/OpenGhost?style=social)
+
+* 【2026-12-14】[aldinokemal/go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) - GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/aldinokemal/go-whatsapp-web-multidevice?style=social)
 
 * 【2026-12-13】[vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) - Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.  
   `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/vshulcz/deja-vu?style=social)
