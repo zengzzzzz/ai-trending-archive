@@ -8,11 +8,32 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-14 (UTC+8)** · **283** projects archived · **189** new this month · **32** found today
+Updated: **2026-12-16 (UTC+8)** · **290** projects archived · **196** new this month · **30** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-16】[rasonyang/ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter) - Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social)
+
+* 【2026-12-16】[oraios/serena](https://github.com/oraios/serena) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/oraios/serena?style=social)
+
+* 【2026-12-16】[openxla/xla](https://github.com/openxla/xla) - A machine learning compiler for GPUs, CPUs, and ML accelerators  
+  `C++` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/openxla/xla?style=social)
+
+* 【2026-12-16】[comet-ml/opik](https://github.com/comet-ml/opik) - Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.  
+  `Java` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/comet-ml/opik?style=social)
+
+* 【2026-12-16】[camunda/camunda](https://github.com/camunda/camunda) - Agentic Orchestration Platform  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/camunda/camunda?style=social)
+
+* 【2026-12-16】[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of high quality Claude Code Plugins.  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/anthropics/claude-plugins-official?style=social)
+
+* 【2026-12-16】[amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) - Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/amElnagdy/delegate-skills?style=social)
 
 * 【2026-12-14】[pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) - A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.  
   `JavaScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
@@ -23,7 +44,7 @@ Updated: **2026-12-14 (UTC+8)** · **283** projects archived · **189** new this
 * 【2026-12-14】[nexmoe/VidBee](https://github.com/nexmoe/VidBee) - Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/nexmoe/VidBee?style=social)
 
-* 【2026-12-14】[mw00/project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.  
+* 【2026-12-14】[mw00/project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.  
   `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/mw00/project-maya?style=social)
 
 * 【2026-12-14】[mudler/LocalAI](https://github.com/mudler/LocalAI) - LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.  
@@ -182,7 +203,7 @@ Updated: **2026-12-14 (UTC+8)** · **283** projects archived · **189** new this
 * 【2026-12-11】[modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) - A community driven registry service for Model Context Protocol (MCP) servers.  
   `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/modelcontextprotocol/registry?style=social)
 
-* 【2026-12-11】[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.  
+* 【2026-12-11】[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) - Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.  
   `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=social)
 
 * 【2026-12-11】[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) - Build resilient agents.  

@@ -163,9 +163,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332279,
-      "forks": 29731,
-      "period_stars": 904,
+      "stars": 338412,
+      "forks": 30200,
+      "period_stars": 589,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -173,12 +173,12 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 904
+          "rank": 6,
+          "period_stars": 589
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-16"
     },
     "affaan-m/ecc": {
       "name": "affaan-m/ECC",
@@ -1098,9 +1098,9 @@
       "url": "https://github.com/vxcontrol/pentagi",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "language": "Go",
-      "stars": 36103,
-      "forks": 5935,
-      "period_stars": 62,
+      "stars": 36266,
+      "forks": 5977,
+      "period_stars": 72,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -1108,21 +1108,21 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 12,
-          "period_stars": 62
+          "rank": 14,
+          "period_stars": 72
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-16"
     },
     "wei-shaw/sub2api": {
       "name": "Wei-Shaw/sub2api",
       "url": "https://github.com/Wei-Shaw/sub2api",
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
-      "stars": 47357,
-      "forks": 10325,
-      "period_stars": 52,
+      "stars": 47516,
+      "forks": 10350,
+      "period_stars": 79,
       "categories": [
         "LLMs & Generative AI"
       ],
@@ -1130,12 +1130,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 5,
-          "period_stars": 52
+          "rank": 13,
+          "period_stars": 79
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-16"
     },
     "quantumnous/new-api": {
       "name": "QuantumNous/new-api",
@@ -1641,9 +1641,9 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 212939,
-      "forks": 12866,
-      "period_stars": 1692,
+      "stars": 213812,
+      "forks": 12685,
+      "period_stars": 752,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -1651,12 +1651,12 @@
         {
           "language": "javascript",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 1692
+          "rank": 4,
+          "period_stars": 752
         }
       ],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "openai/codex-plugin-cc": {
       "name": "openai/codex-plugin-cc",
@@ -1686,9 +1686,9 @@
       "url": "https://github.com/HaD0Yun/CozyClay",
       "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
       "language": "JavaScript",
-      "stars": 1846,
-      "forks": 212,
-      "period_stars": 31,
+      "stars": 1876,
+      "forks": 226,
+      "period_stars": 60,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -1696,12 +1696,12 @@
         {
           "language": "javascript",
           "period": "daily",
-          "rank": 10,
-          "period_stars": 31
+          "rank": 3,
+          "period_stars": 60
         }
       ],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-16"
     },
     "mrdbourke/pytorch-deep-learning": {
       "name": "mrdbourke/pytorch-deep-learning",
@@ -2042,10 +2042,10 @@
       "name": "microsoft/copilot-sdk",
       "url": "https://github.com/microsoft/copilot-sdk",
       "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
-      "language": "Rust",
-      "stars": 10742,
-      "forks": 1553,
-      "period_stars": 5,
+      "language": "Java",
+      "stars": 10788,
+      "forks": 1562,
+      "period_stars": 7,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2053,12 +2053,12 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 5,
-          "period_stars": 5
+          "rank": 2,
+          "period_stars": 7
         }
       ],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-16"
     },
     "langchain4j/langchain4j": {
       "name": "langchain4j/langchain4j",
@@ -2177,9 +2177,9 @@
       "url": "https://github.com/jiwoochris/artex-global",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
-      "stars": 5970,
-      "forks": 4377,
-      "period_stars": 203,
+      "stars": 6522,
+      "forks": 4674,
+      "period_stars": 56,
       "categories": [
         "LLMs & Generative AI"
       ],
@@ -2187,12 +2187,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 1,
-          "period_stars": 203
+          "rank": 5,
+          "period_stars": 56
         }
       ],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-16"
     },
     "infisical/infisical": {
       "name": "Infisical/infisical",
@@ -2845,29 +2845,23 @@
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
-      "stars": 79727,
-      "forks": 12383,
-      "period_stars": 500,
+      "stars": 80428,
+      "forks": 12482,
+      "period_stars": 761,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 6,
-          "period_stars": 500
-        },
-        {
           "language": "python",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 500
+          "rank": 8,
+          "period_stars": 761
         }
       ],
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "voltagent/awesome-design-md": {
       "name": "VoltAgent/awesome-design-md",
@@ -3053,9 +3047,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 40004,
-      "forks": 2832,
-      "period_stars": 1524,
+      "stars": 41061,
+      "forks": 2718,
+      "period_stars": 970,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -3064,18 +3058,18 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 1524
+          "rank": 7,
+          "period_stars": 970
         },
         {
           "language": "javascript",
           "period": "daily",
           "rank": 1,
-          "period_stars": 1524
+          "period_stars": 970
         }
       ],
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "duixcom/duix-avatar": {
       "name": "duixcom/Duix-Avatar",
@@ -3398,9 +3392,9 @@
       "url": "https://github.com/apache/doris",
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
-      "stars": 16306,
-      "forks": 4060,
-      "period_stars": 7,
+      "stars": 16319,
+      "forks": 4061,
+      "period_stars": 6,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -3408,12 +3402,12 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 11,
-          "period_stars": 7
+          "rank": 8,
+          "period_stars": 6
         }
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-16"
     },
     "damrsn/neuralnote": {
       "name": "DamRsn/NeuralNote",
@@ -3442,9 +3436,9 @@
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "language": "TypeScript",
-      "stars": 396103,
-      "forks": 83230,
-      "period_stars": 114,
+      "stars": 396252,
+      "forks": 83206,
+      "period_stars": 128,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -3452,12 +3446,12 @@
         {
           "language": "typescript",
           "period": "daily",
-          "rank": 9,
-          "period_stars": 114
+          "rank": 14,
+          "period_stars": 128
         }
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-16"
     },
     "cheaper-inference/omniroute": {
       "name": "cheaper-inference/OmniRoute",
@@ -3933,9 +3927,9 @@
       "url": "https://github.com/milvus-io/milvus",
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "language": "Go",
-      "stars": 46837,
-      "forks": 4363,
-      "period_stars": 10,
+      "stars": 46880,
+      "forks": 4376,
+      "period_stars": 12,
       "categories": [
         "Retrieval, Vectors & Model Infrastructure"
       ],
@@ -3943,12 +3937,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 6,
-          "period_stars": 10
+          "rank": 20,
+          "period_stars": 12
         }
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-16"
     },
     "maximhq/bifrost": {
       "name": "maximhq/bifrost",
@@ -4268,9 +4262,9 @@
       "url": "https://github.com/ghorbelhamdi/buddy-android",
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
-      "stars": 505,
-      "forks": 95,
-      "period_stars": 57,
+      "stars": 526,
+      "forks": 99,
+      "period_stars": 18,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -4279,12 +4273,12 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 57
+          "rank": 13,
+          "period_stars": 18
         }
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "lvgl/lvgl": {
       "name": "lvgl/lvgl",
@@ -4514,9 +4508,9 @@
       "url": "https://github.com/google/ax",
       "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
       "language": "Go",
-      "stars": 15244,
-      "forks": 853,
-      "period_stars": 50,
+      "stars": 15342,
+      "forks": 863,
+      "period_stars": 25,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -4524,12 +4518,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 16,
-          "period_stars": 50
+          "rank": 12,
+          "period_stars": 25
         }
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-16"
     },
     "hatchet-dev/hatchet": {
       "name": "hatchet-dev/hatchet",
@@ -4957,11 +4951,11 @@
     "mervinpraison/praisonai": {
       "name": "MervinPraison/PraisonAI",
       "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
       "language": "Python",
-      "stars": 10466,
-      "forks": 1971,
-      "period_stars": 312,
+      "stars": 10493,
+      "forks": 1892,
+      "period_stars": 23,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -4970,11 +4964,11 @@
           "language": "python",
           "period": "daily",
           "rank": 9,
-          "period_stars": 312
+          "period_stars": 23
         }
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "yetone/magpie": {
       "name": "yetone/magpie",
@@ -5026,9 +5020,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 41141,
-      "forks": 14999,
-      "period_stars": 1170,
+      "stars": 42677,
+      "forks": 15348,
+      "period_stars": 1296,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -5037,11 +5031,11 @@
           "language": "go",
           "period": "daily",
           "rank": 4,
-          "period_stars": 1170
+          "period_stars": 1296
         }
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "modelcontextprotocol/registry": {
       "name": "modelcontextprotocol/registry",
@@ -5700,37 +5694,31 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars": 53853,
-      "forks": 6557,
-      "period_stars": 672,
+      "stars": 54410,
+      "forks": 6663,
+      "period_stars": 608,
       "categories": [
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 9,
-          "period_stars": 672
-        },
-        {
           "language": "typescript",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 672
+          "rank": 4,
+          "period_stars": 608
         }
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "vshulcz/deja-vu": {
       "name": "vshulcz/deja-vu",
       "url": "https://github.com/vshulcz/deja-vu",
       "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
       "language": "Go",
-      "stars": 1863,
-      "forks": 249,
-      "period_stars": 23,
+      "stars": 1909,
+      "forks": 263,
+      "period_stars": 42,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -5738,12 +5726,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 23
+          "rank": 8,
+          "period_stars": 42
         }
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "openbkn-ai/bkn-foundry": {
       "name": "openbkn-ai/bkn-foundry",
@@ -5817,9 +5805,9 @@
       "url": "https://github.com/Anjok07/ultimatevocalremovergui",
       "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
       "language": "Python",
-      "stars": 27862,
-      "forks": 2158,
-      "period_stars": 50,
+      "stars": 27982,
+      "forks": 2160,
+      "period_stars": 106,
       "categories": [
         "Machine Learning & Deep Learning"
       ],
@@ -5827,49 +5815,43 @@
         {
           "language": "python",
           "period": "daily",
-          "rank": 8,
-          "period_stars": 50
+          "rank": 5,
+          "period_stars": 106
         }
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "openai/skills": {
       "name": "openai/skills",
       "url": "https://github.com/openai/skills",
       "description": "Skills Catalog for Codex",
       "language": "Python",
-      "stars": 29702,
-      "forks": 2155,
-      "period_stars": 99,
+      "stars": 30196,
+      "forks": 2249,
+      "period_stars": 509,
       "categories": [
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 5,
-          "period_stars": 99
-        },
-        {
           "language": "python",
           "period": "daily",
-          "rank": 1,
-          "period_stars": 99
+          "rank": 12,
+          "period_stars": 509
         }
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "vectifyai/pageindex": {
       "name": "VectifyAI/PageIndex",
       "url": "https://github.com/VectifyAI/PageIndex",
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "language": "Python",
-      "stars": 41281,
-      "forks": 3539,
-      "period_stars": 245,
+      "stars": 41331,
+      "forks": 3545,
+      "period_stars": 43,
       "categories": [
         "Retrieval, Vectors & Model Infrastructure"
       ],
@@ -5877,12 +5859,12 @@
         {
           "language": "python",
           "period": "daily",
-          "rank": 13,
-          "period_stars": 245
+          "rank": 14,
+          "period_stars": 43
         }
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "neomjs/neo": {
       "name": "neomjs/neo",
@@ -6000,9 +5982,9 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 103105,
-      "forks": 9786,
-      "period_stars": 2731,
+      "stars": 106437,
+      "forks": 10068,
+      "period_stars": 3188,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -6011,18 +5993,18 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 1,
-          "period_stars": 2731
+          "rank": 2,
+          "period_stars": 3188
         },
         {
           "language": "typescript",
           "period": "daily",
           "rank": 1,
-          "period_stars": 2731
+          "period_stars": 3188
         }
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "douyinfe/semi-design": {
       "name": "DouyinFE/semi-design",
@@ -6315,10 +6297,10 @@
     "mw00/project-maya": {
       "name": "mw00/project-maya",
       "url": "https://github.com/mw00/project-maya",
-      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
+      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
-      "stars": 3976,
-      "forks": 597,
+      "stars": 4048,
+      "forks": 604,
       "period_stars": 62,
       "categories": [
         "LLMs & Generative AI"
@@ -6327,12 +6309,12 @@
         {
           "language": "c++",
           "period": "daily",
-          "rank": 10,
+          "rank": 5,
           "period_stars": 62
         }
       ],
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "nyosegawa/speech.cpp": {
       "name": "nyosegawa/speech.cpp",
@@ -6422,6 +6404,163 @@
       ],
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14"
+    },
+    "rasonyang/ai-native-callcenter": {
+      "name": "rasonyang/ai-native-callcenter",
+      "url": "https://github.com/rasonyang/ai-native-callcenter",
+      "description": "Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).",
+      "language": "Go",
+      "stars": 977,
+      "forks": 213,
+      "period_stars": 16,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "go",
+          "period": "daily",
+          "rank": 17,
+          "period_stars": 16
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "anthropics/claude-plugins-official": {
+      "name": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "language": "Python",
+      "stars": 49942,
+      "forks": 5311,
+      "period_stars": 76,
+      "categories": [
+        "LLMs & Generative AI"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 11,
+          "period_stars": 76
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "oraios/serena": {
+      "name": "oraios/serena",
+      "url": "https://github.com/oraios/serena",
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
+      "language": "Python",
+      "stars": 32271,
+      "forks": 2233,
+      "period_stars": 40,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 13,
+          "period_stars": 40
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "amelnagdy/delegate-skills": {
+      "name": "amElnagdy/delegate-skills",
+      "url": "https://github.com/amElnagdy/delegate-skills",
+      "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
+      "language": "JavaScript",
+      "stars": 2805,
+      "forks": 273,
+      "period_stars": 37,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "javascript",
+          "period": "daily",
+          "rank": 9,
+          "period_stars": 37
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "camunda/camunda": {
+      "name": "camunda/camunda",
+      "url": "https://github.com/camunda/camunda",
+      "description": "Agentic Orchestration Platform",
+      "language": "Java",
+      "stars": 4386,
+      "forks": 925,
+      "period_stars": 2,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "java",
+          "period": "daily",
+          "rank": 4,
+          "period_stars": 2
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "comet-ml/opik": {
+      "name": "comet-ml/opik",
+      "url": "https://github.com/comet-ml/opik",
+      "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
+      "language": "Java",
+      "stars": 23633,
+      "forks": 2041,
+      "period_stars": 10,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools",
+        "Retrieval, Vectors & Model Infrastructure"
+      ],
+      "sources": [
+        {
+          "language": "java",
+          "period": "daily",
+          "rank": 6,
+          "period_stars": 10
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "openxla/xla": {
+      "name": "openxla/xla",
+      "url": "https://github.com/openxla/xla",
+      "description": "A machine learning compiler for GPUs, CPUs, and ML accelerators",
+      "language": "C++",
+      "stars": 4720,
+      "forks": 1065,
+      "period_stars": 4,
+      "categories": [
+        "Machine Learning & Deep Learning"
+      ],
+      "sources": [
+        {
+          "language": "c++",
+          "period": "daily",
+          "rank": 9,
+          "period_stars": 4
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     }
   }
 }
