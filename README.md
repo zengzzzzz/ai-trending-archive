@@ -8,14 +8,29 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-16 (UTC+8)** · **290** projects archived · **196** new this month · **30** found today
+Updated: **2026-12-16 (UTC+8)** · **301** projects archived · **207** new this month · **47** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
 
+* 【2026-12-16】[Zaneris/passenger](https://github.com/Zaneris/passenger) - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.  
+  `C#` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Zaneris/passenger?style=social)
+
+* 【2026-12-16】[yreidev/workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel) - 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。  
+  `Go` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/yreidev/workbuddy2api-panel?style=social)
+
+* 【2026-12-16】[sqfcyily/deva](https://github.com/sqfcyily/deva) - 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/sqfcyily/deva?style=social)
+
+* 【2026-12-16】[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - from vibe coding to agentic engineering - practice makes claude perfect  
+  `HTML` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=social)
+
 * 【2026-12-16】[rasonyang/ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter) - Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).  
   `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social)
+
+* 【2026-12-16】[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) - Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social)
 
 * 【2026-12-16】[oraios/serena](https://github.com/oraios/serena) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent  
   `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/oraios/serena?style=social)
@@ -23,11 +38,29 @@ Updated: **2026-12-16 (UTC+8)** · **290** projects archived · **196** new this
 * 【2026-12-16】[openxla/xla](https://github.com/openxla/xla) - A machine learning compiler for GPUs, CPUs, and ML accelerators  
   `C++` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/openxla/xla?style=social)
 
+* 【2026-12-16】[karpathy/llama2.c](https://github.com/karpathy/llama2.c) - Inference Llama 2 in one file of pure C  
+  `C` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/karpathy/llama2.c?style=social)
+
+* 【2026-12-16】[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) -   
+  `Python` · AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/jamwithai/production-agentic-rag-course?style=social)
+
+* 【2026-12-16】[grafana/gcx](https://github.com/grafana/gcx) - A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/grafana/gcx?style=social)
+
 * 【2026-12-16】[comet-ml/opik](https://github.com/comet-ml/opik) - Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.  
   `Java` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/comet-ml/opik?style=social)
 
 * 【2026-12-16】[camunda/camunda](https://github.com/camunda/camunda) - Agentic Orchestration Platform  
   `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/camunda/camunda?style=social)
+
+* 【2026-12-16】[beenuar/AiSOC](https://github.com/beenuar/AiSOC) - Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/beenuar/AiSOC?style=social)
+
+* 【2026-12-16】[apache/hertzbeat](https://github.com/apache/hertzbeat) - An AI-powered next-generation open source real-time observability system.  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/apache/hertzbeat?style=social)
+
+* 【2026-12-16】[anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/anthropics/knowledge-work-plugins?style=social)
 
 * 【2026-12-16】[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of high quality Claude Code Plugins.  
   `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/anthropics/claude-plugins-official?style=social)
