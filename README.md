@@ -8,7 +8,7 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-16 (UTC+8)** · **301** projects archived · **207** new this month · **47** found today
+Updated: **2026-12-17 (UTC+8)** · **301** projects archived · **207** new this month · **23** found today
 
 [Monthly Archives](archived/README.md)
 
