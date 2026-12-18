@@ -8,13 +8,61 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-17 (UTC+8)** · **301** projects archived · **207** new this month · **23** found today
+Updated: **2026-12-18 (UTC+8)** · **317** projects archived · **223** new this month · **33** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
 
-* 【2026-12-16】[Zaneris/passenger](https://github.com/Zaneris/passenger) - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.  
+* 【2026-12-18】[yikart/AiToEarn](https://github.com/yikart/AiToEarn) - Let's use AI to Earn!  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/yikart/AiToEarn?style=social)
+
+* 【2026-12-18】[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) - Open, Multi-modal Catalog for Data & AI  
+  `Java` · AI Agents & Developer Tools, Vision, Speech & Multimodal AI · ![Stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social)
+
+* 【2026-12-18】[truefoundry/trueforge](https://github.com/truefoundry/trueforge) - The open-source agent harness - the runtime layer that turns an LLM into a working agent.  
+  `TypeScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/truefoundry/trueforge?style=social)
+
+* 【2026-12-18】[sun168567/cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) - 在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal  
+  `TypeScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/sun168567/cc-desk-tunnel?style=social)
+
+* 【2026-12-18】[soumatheusgomes/vibe-coding-toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) - A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/soumatheusgomes/vibe-coding-toolkit?style=social)
+
+* 【2026-12-18】[skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/skyhook-io/radar?style=social)
+
+* 【2026-12-18】[PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill) - 🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/PenglongHuang/chinese-novelist-skill?style=social)
+
+* 【2026-12-18】[MemPalace/mempalace](https://github.com/MemPalace/mempalace) - The best-benchmarked open-source AI memory system. And it's free.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/MemPalace/mempalace?style=social)
+
+* 【2026-12-18】[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Leonxlnx/cinetic?style=social)
+
+* 【2026-12-18】[jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) - Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/jaisurya-dev-art/rigby2d?style=social)
+
+* 【2026-12-18】[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.  
+  `JavaScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/HiveForensics-AI/knolo-core?style=social)
+
+* 【2026-12-18】[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) - Skills for the Gemini API, SDK and model/agent interactions  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/google-gemini/gemini-skills?style=social)
+
+* 【2026-12-18】[google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) - LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.  
+  `C++` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/google-ai-edge/LiteRT-LM?style=social)
+
+* 【2026-12-18】[dsx-ai-factory/run-ai](https://github.com/dsx-ai-factory/run-ai) - Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/dsx-ai-factory/run-ai?style=social)
+
+* 【2026-12-18】[CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) - SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/CodeWithCJ/SparkyFitness?style=social)
+
+* 【2026-12-18】[ai-dynamo/nixl](https://github.com/ai-dynamo/nixl) - NVIDIA Inference Xfer Library (NIXL)  
+  `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/ai-dynamo/nixl?style=social)
+
+* 【2026-12-16】[Zaneris/passenger](https://github.com/Zaneris/passenger) - A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.  
   `C#` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Zaneris/passenger?style=social)
 
 * 【2026-12-16】[yreidev/workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel) - 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。  
