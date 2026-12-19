@@ -8,11 +8,47 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-18 (UTC+8)** · **317** projects archived · **223** new this month · **33** found today
+Updated: **2026-12-19 (UTC+8)** · **329** projects archived · **235** new this month · **41** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-19】[YishenTu/claudian](https://github.com/YishenTu/claudian) - An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/YishenTu/claudian?style=social)
+
+* 【2026-12-19】[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) - PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/NVIDIA/physicsnemo?style=social)
+
+* 【2026-12-19】[LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) - MCP Server for Ghidra  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/LaurieWired/GhidraMCP?style=social)
+
+* 【2026-12-19】[langgenius/dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.  
+  `Python` · AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/langgenius/dify?style=social)
+
+* 【2026-12-19】[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) - Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Kilo-Org/kilocode?style=social)
+
+* 【2026-12-19】[fastrepl/anarlog](https://github.com/fastrepl/anarlog) - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.  
+  `Rust` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/fastrepl/anarlog?style=social)
+
+* 【2026-12-19】[digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) - Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/digitalsamba/agent-video-toolkit?style=social)
+
+* 【2026-12-19】[BerriAI/litellm](https://github.com/BerriAI/litellm) - The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging \[Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM\]  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social)
+
+* 【2026-12-19】[alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) - Agentic AI Framework for Java Developers  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/alibaba/spring-ai-alibaba?style=social)
+
+* 【2026-12-19】[agentscope-ai/AgentTeams](https://github.com/agentscope-ai/AgentTeams) - An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/agentscope-ai/AgentTeams?style=social)
+
+* 【2026-12-19】[agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) - Build distributed, production-grade, long-running agents.  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/agentscope-ai/agentscope-java?style=social)
+
+* 【2026-12-19】[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/0x4m4/hexstrike-ai?style=social)
 
 * 【2026-12-18】[yikart/AiToEarn](https://github.com/yikart/AiToEarn) - Let's use AI to Earn!  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/yikart/AiToEarn?style=social)
@@ -125,7 +161,7 @@ Updated: **2026-12-18 (UTC+8)** · **317** projects archived · **223** new this
 * 【2026-12-14】[nexmoe/VidBee](https://github.com/nexmoe/VidBee) - Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/nexmoe/VidBee?style=social)
 
-* 【2026-12-14】[mw00/project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.  
+* 【2026-12-14】[mw00/project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.  
   `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/mw00/project-maya?style=social)
 
 * 【2026-12-14】[mudler/LocalAI](https://github.com/mudler/LocalAI) - LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.  
@@ -395,7 +431,7 @@ Updated: **2026-12-18 (UTC+8)** · **317** projects archived · **223** new this
 * 【2026-12-09】[Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) - 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。  
   `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Usagi-org/ai-goofish-monitor?style=social)
 
-* 【2026-12-09】[opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.  
+* 【2026-12-09】[opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.  
   `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/opendataloader-project/opendataloader-pdf?style=social)
 
 * 【2026-12-09】[openai/codex-security](https://github.com/openai/codex-security) - OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security  
