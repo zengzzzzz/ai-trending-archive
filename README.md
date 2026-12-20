@@ -8,11 +8,50 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-19 (UTC+8)** · **329** projects archived · **235** new this month · **41** found today
+Updated: **2026-12-20 (UTC+8)** · **342** projects archived · **248** new this month · **41** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-20】[pascalorg/editor](https://github.com/pascalorg/editor) - Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/pascalorg/editor?style=social)
+
+* 【2026-12-20】[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/openbq-org/OpenBB?style=social)
+
+* 【2026-12-20】[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=social)
+
+* 【2026-12-20】[Javis603/token-monitor](https://github.com/Javis603/token-monitor) - Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Javis603/token-monitor?style=social)
+
+* 【2026-12-20】[Inginnng/EditHere](https://github.com/Inginnng/EditHere) - EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。  
+  `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Inginnng/EditHere?style=social)
+
+* 【2026-12-20】[google/adk-java](https://github.com/google/adk-java) - An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/google/adk-java?style=social)
+
+* 【2026-12-20】[FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) - FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.  
+  `Python` · Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/FlashML-org/FreeToken?style=social)
+
+* 【2026-12-20】[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  
+  `C++` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/deepseek-ai/3FS?style=social)
+
+* 【2026-12-20】[cynicalight/NeoRead](https://github.com/cynicalight/NeoRead) - Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/cynicalight/NeoRead?style=social)
+
+* 【2026-12-20】[chu0119/Pojun](https://github.com/chu0119/Pojun) - AI 自主渗透测试 · 红队作战平台 \| 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 \| LLM 三通道轮询 \| 全程证据留痕 \| 原百度攻防赛冠军项目独立演进版  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/chu0119/Pojun?style=social)
+
+* 【2026-12-20】[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) - Your AI workspace for models, agents, and productivity.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=social)
+
+* 【2026-12-20】[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/asgeirtj/system_prompts_leaks?style=social)
+
+* 【2026-12-20】[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) - Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/ahujasid/mcp-for-blender?style=social)
 
 * 【2026-12-19】[YishenTu/claudian](https://github.com/YishenTu/claudian) - An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.  
   `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/YishenTu/claudian?style=social)
@@ -368,7 +407,7 @@ Updated: **2026-12-19 (UTC+8)** · **329** projects archived · **235** new this
 * 【2026-12-10】[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) - The batteries-included agent harness.  
   `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/langchain-ai/deepagents?style=social)
 
-* 【2026-12-10】[JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere) - llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 340TPS (5.9K prefill) at 100k depth on qwen4 35a3b; 120+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth  
+* 【2026-12-10】[JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere) - llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth  
   `C++` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/JakeATX/llamAmpere?style=social)
 
 * 【2026-12-10】[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) - 🪓 An orchestration engine for background tasks, AI agents, and durable workflows  
@@ -500,7 +539,7 @@ Updated: **2026-12-19 (UTC+8)** · **329** projects archived · **235** new this
 * 【2026-12-08】[vercel/ai](https://github.com/vercel/ai) - The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/vercel/ai?style=social)
 
-* 【2026-12-08】[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
+* 【2026-12-08】[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
   `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/sickn33/agentic-awesome-skills?style=social)
 
 * 【2026-12-08】[ruvnet/ruflo](https://github.com/ruvnet/ruflo) - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated  
@@ -566,7 +605,7 @@ Updated: **2026-12-19 (UTC+8)** · **329** projects archived · **235** new this
 * 【2026-12-07】[DamRsn/NeuralNote](https://github.com/DamRsn/NeuralNote) - Audio Plugin for Audio to MIDI transcription using deep learning.  
   `C++` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/DamRsn/NeuralNote?style=social)
 
-* 【2026-12-07】[CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - The free coding agent  
+* 【2026-12-07】[CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/CodebuffAI/freebuff?style=social)
 
 * 【2026-12-07】[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.  
