@@ -8,11 +8,56 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-20 (UTC+8)** · **342** projects archived · **248** new this month · **41** found today
+Updated: **2026-12-21 (UTC+8)** · **357** projects archived · **263** new this month · **38** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-21】[zzet/gortex](https://github.com/zzet/gortex) - Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.  
+  `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/zzet/gortex?style=social)
+
+* 【2026-12-21】[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) - Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More  
+  `TypeScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=social)
+
+* 【2026-12-21】[supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) - Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/supermemoryai/supermemory?style=social)
+
+* 【2026-12-21】[strelov1/freehire](https://github.com/strelov1/freehire) - Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/strelov1/freehire?style=social)
+
+* 【2026-12-21】[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=social)
+
+* 【2026-12-21】[NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) - Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/NoFxAiOS/nofx?style=social)
+
+* 【2026-12-21】[mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) - Minimal CLI coding agent by Mistral  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/mistralai/mistral-vibe?style=social)
+
+* 【2026-12-21】[martin-ger/esp32_nat_router](https://github.com/martin-ger/esp32_nat_router) - An AI-enabled NAT Router/Firewall for the ESP32  
+  `C` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/martin-ger/esp32_nat_router?style=social)
+
+* 【2026-12-21】[livekit/agents](https://github.com/livekit/agents) - A framework for building realtime voice AI agents 🤖🎙️📹  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/livekit/agents?style=social)
+
+* 【2026-12-21】[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/kalil0321/reverse-api-engineer?style=social)
+
+* 【2026-12-21】[google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - An (experimental) CLI for the Gemini API  
+  `Go` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/google-gemini/gemini-api-cli?style=social)
+
+* 【2026-12-21】[cline/cline](https://github.com/cline/cline) - Autonomous coding agent as an SDK, IDE extension, or CLI assistant.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/cline/cline?style=social)
+
+* 【2026-12-21】[Azure/azure-dev](https://github.com/Azure/azure-dev) - A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Azure/azure-dev?style=social)
+
+* 【2026-12-21】[assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) - Typescript/React Library for AI Chat 💬🚀  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/assistant-ui/assistant-ui?style=social)
+
+* 【2026-12-21】[1jehuang/jcode](https://github.com/1jehuang/jcode) - High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows  
+  `Rust` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/1jehuang/jcode?style=social)
 
 * 【2026-12-20】[pascalorg/editor](https://github.com/pascalorg/editor) - Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/pascalorg/editor?style=social)
