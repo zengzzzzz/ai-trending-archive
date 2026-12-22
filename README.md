@@ -8,11 +8,41 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-21 (UTC+8)** · **357** projects archived · **263** new this month · **38** found today
+Updated: **2026-12-22 (UTC+8)** · **367** projects archived · **273** new this month · **36** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-22】[SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users.  
+  `JavaScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social)
+
+* 【2026-12-22】[scenario-labs/skills](https://github.com/scenario-labs/skills) - Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/scenario-labs/skills?style=social)
+
+* 【2026-12-22】[NVIDIA/garak](https://github.com/NVIDIA/garak) - the LLM vulnerability scanner  
+  `Python` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social)
+
+* 【2026-12-22】[mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) - List of Permanent Free LLM APIs (API Keys)  
+  `JavaScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/mnfst/awesome-free-llm-apis?style=social)
+
+* 【2026-12-22】[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) - AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=social)
+
+* 【2026-12-22】[MengTo/Skills](https://github.com/MengTo/Skills) - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.  
+  `HTML` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/MengTo/Skills?style=social)
+
+* 【2026-12-22】[leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++  
+  `C++` · LLMs & Generative AI, Vision, Speech & Multimodal AI · ![Stars](https://img.shields.io/github/stars/leejet/stable-diffusion.cpp?style=social)
+
+* 【2026-12-22】[lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) - Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/lcy362/agnes-video-generator?style=social)
+
+* 【2026-12-22】[invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) - Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=social)
+
+* 【2026-12-22】[github/github-mcp-server](https://github.com/github/github-mcp-server) - GitHub's official MCP Server  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/github/github-mcp-server?style=social)
 
 * 【2026-12-21】[zzet/gortex](https://github.com/zzet/gortex) - Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.  
   `Go` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/zzet/gortex?style=social)
@@ -584,7 +614,7 @@ Updated: **2026-12-21 (UTC+8)** · **357** projects archived · **263** new this
 * 【2026-12-08】[vercel/ai](https://github.com/vercel/ai) - The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/vercel/ai?style=social)
 
-* 【2026-12-08】[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
+* 【2026-12-08】[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
   `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/sickn33/agentic-awesome-skills?style=social)
 
 * 【2026-12-08】[ruvnet/ruflo](https://github.com/ruvnet/ruflo) - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated  
