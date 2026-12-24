@@ -8,11 +8,35 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-23 (UTC+8)** · **379** projects archived · **285** new this month · **47** found today
+Updated: **2026-12-24 (UTC+8)** · **387** projects archived · **293** new this month · **33** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-24】[supabase/supabase](https://github.com/supabase/supabase) - The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/supabase/supabase?style=social)
+
+* 【2026-12-24】[spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) - An Application Framework for AI Engineering  
+  `Java` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/spring-projects/spring-ai?style=social)
+
+* 【2026-12-24】[pingcap/tidb](https://github.com/pingcap/tidb) - TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.  
+  `Go` · AI Agents & Developer Tools, Retrieval, Vectors & Model Infrastructure · ![Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social)
+
+* 【2026-12-24】[onlook-dev/onlook](https://github.com/onlook-dev/onlook) - The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/onlook-dev/onlook?style=social)
+
+* 【2026-12-24】[mlflow/mlflow](https://github.com/mlflow/mlflow) - The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social)
+
+* 【2026-12-24】[Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) - Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.  
+  `Python` · AI Agents & Developer Tools, Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/Lightning-AI/pytorch-lightning?style=social)
+
+* 【2026-12-24】[deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) - DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.  
+  `Python` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/deepspeedai/DeepSpeed?style=social)
+
+* 【2026-12-24】[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/coreyhaines31/marketingskills?style=social)
 
 * 【2026-12-23】[Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput  
   `C` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Zagitta/gpu-unlock?style=social)
@@ -650,7 +674,7 @@ Updated: **2026-12-23 (UTC+8)** · **379** projects archived · **285** new this
 * 【2026-12-08】[vercel/ai](https://github.com/vercel/ai) - The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/vercel/ai?style=social)
 
-* 【2026-12-08】[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
+* 【2026-12-08】[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  
   `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/sickn33/agentic-awesome-skills?style=social)
 
 * 【2026-12-08】[ruvnet/ruflo](https://github.com/ruvnet/ruflo) - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated  
