@@ -8,11 +8,59 @@ A daily, deduplicated archive of AI projects on GitHub Trending, with monthly hi
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-24 (UTC+8)** · **387** projects archived · **293** new this month · **33** found today
+Updated: **2026-12-25 (UTC+8)** · **403** projects archived · **309** new this month · **47** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-25】[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) - ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/wanshuiyin/Auto-claude-code-research-in-sleep?style=social)
+
+* 【2026-12-25】[Thysrael/Horizon](https://github.com/Thysrael/Horizon) - 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/Thysrael/Horizon?style=social)
+
+* 【2026-12-25】[pydantic/monty](https://github.com/pydantic/monty) - A secure Python sandbox, written in Rust, for code written by AI.  
+  `Rust` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/pydantic/monty?style=social)
+
+* 【2026-12-25】[open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) - Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/open-gsd/gsd-core?style=social)
+
+* 【2026-12-25】[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) - Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/melgarafael/DeskcommCRM?style=social)
+
+* 【2026-12-25】[makecindy/cindy](https://github.com/makecindy/cindy) - Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/makecindy/cindy?style=social)
+
+* 【2026-12-25】[kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) - Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/kortix-ai/CompanyOS?style=social)
+
+* 【2026-12-25】[karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) - A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search  
+  `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/karakeep-app/karakeep?style=social)
+
+* 【2026-12-25】[k4yt3x/video2x](https://github.com/k4yt3x/video2x) - A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.  
+  `C++` · Machine Learning & Deep Learning · ![Stars](https://img.shields.io/github/stars/k4yt3x/video2x?style=social)
+
+* 【2026-12-25】[islandmed/SculptForge](https://github.com/islandmed/SculptForge) - Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.  
+  `C++` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/islandmed/SculptForge?style=social)
+
+* 【2026-12-25】[google-gemini/demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos  
+  `JavaScript` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/google-gemini/demolab?style=social)
+
+* 【2026-12-25】[fleetdm/fleet](https://github.com/fleetdm/fleet) - AI-native device management for every OS  
+  `Go` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social)
+
+* 【2026-12-25】[f/prompts.chat](https://github.com/f/prompts.chat) - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.  
+  `MDX` · LLMs & Generative AI · ![Stars](https://img.shields.io/github/stars/f/prompts.chat?style=social)
+
+* 【2026-12-25】[docling-project/docling](https://github.com/docling-project/docling) - Get your documents ready for gen AI  
+  `Python` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/docling-project/docling?style=social)
+
+* 【2026-12-25】[conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.  
+  `JavaScript` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=social)
+
+* 【2026-12-25】[confident-ai/deepeval](https://github.com/confident-ai/deepeval) - The LLM Evaluation Framework  
+  `Python` · LLMs & Generative AI, AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social)
 
 * 【2026-12-24】[supabase/supabase](https://github.com/supabase/supabase) - The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.  
   `TypeScript` · AI Agents & Developer Tools · ![Stars](https://img.shields.io/github/stars/supabase/supabase?style=social)
