@@ -173,9 +173,9 @@
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 328329,
-      "forks": 47876,
-      "period_stars": 530,
+      "stars": 329123,
+      "forks": 47972,
+      "period_stars": 910,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -184,12 +184,12 @@
         {
           "language": "javascript",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 530
+          "rank": 4,
+          "period_stars": 910
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "n8n-io/n8n": {
       "name": "n8n-io/n8n",
@@ -550,9 +550,9 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 111346,
-      "forks": 18400,
-      "period_stars": 1051,
+      "stars": 112548,
+      "forks": 18533,
+      "period_stars": 1281,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -562,17 +562,17 @@
           "language": "all",
           "period": "daily",
           "rank": 14,
-          "period_stars": 1051
+          "period_stars": 1281
         },
         {
           "language": "typescript",
           "period": "daily",
           "rank": 3,
-          "period_stars": 1051
+          "period_stars": 1281
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "leonxlnx/taste-skill": {
       "name": "Leonxlnx/taste-skill",
@@ -935,9 +935,9 @@
       "url": "https://github.com/tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "language": "C++",
-      "stars": 200270,
-      "forks": 76789,
-      "period_stars": 67,
+      "stars": 200295,
+      "forks": 76791,
+      "period_stars": 49,
       "categories": [
         "Machine Learning & Deep Learning"
       ],
@@ -945,12 +945,12 @@
         {
           "language": "c++",
           "period": "daily",
-          "rank": 6,
-          "period_stars": 67
+          "rank": 7,
+          "period_stars": 49
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "ggml-org/llama.cpp": {
       "name": "ggml-org/llama.cpp",
@@ -1026,9 +1026,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 60971,
-      "forks": 4713,
-      "period_stars": 444,
+      "stars": 61369,
+      "forks": 4750,
+      "period_stars": 469,
       "categories": [
         "LLMs & Generative AI"
       ],
@@ -1036,27 +1036,27 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 10,
-          "period_stars": 444
+          "rank": 3,
+          "period_stars": 469
         },
         {
           "language": "go",
           "period": "daily",
           "rank": 1,
-          "period_stars": 444
+          "period_stars": 469
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "tencent/loopforge": {
       "name": "Tencent/LoopForge",
       "url": "https://github.com/Tencent/LoopForge",
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
-      "stars": 6921,
-      "forks": 985,
-      "period_stars": 69,
+      "stars": 7142,
+      "forks": 1029,
+      "period_stars": 42,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -1065,12 +1065,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 12,
-          "period_stars": 69
+          "rank": 9,
+          "period_stars": 42
         }
       ],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-26"
     },
     "opensandbox-group/opensandbox": {
       "name": "opensandbox-group/OpenSandbox",
@@ -1551,29 +1551,23 @@
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 129539,
-      "forks": 16830,
-      "period_stars": 422,
+      "stars": 129735,
+      "forks": 16875,
+      "period_stars": 413,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 5,
-          "period_stars": 422
-        },
-        {
           "language": "typescript",
           "period": "daily",
-          "rank": 1,
-          "period_stars": 422
+          "rank": 13,
+          "period_stars": 413
         }
       ],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "wonderwhy-er/desktopcommandermcp": {
       "name": "wonderwhy-er/DesktopCommanderMCP",
@@ -2005,9 +1999,9 @@
       "url": "https://github.com/multica-ai/multica",
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
-      "stars": 61727,
-      "forks": 8115,
-      "period_stars": 151,
+      "stars": 61824,
+      "forks": 8126,
+      "period_stars": 140,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -2017,11 +2011,11 @@
           "language": "go",
           "period": "daily",
           "rank": 3,
-          "period_stars": 151
+          "period_stars": 140
         }
       ],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "gastownhall/beads": {
       "name": "gastownhall/beads",
@@ -2072,9 +2066,9 @@
       "url": "https://github.com/langchain4j/langchain4j",
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "language": "Java",
-      "stars": 13528,
-      "forks": 2767,
-      "period_stars": 7,
+      "stars": 13567,
+      "forks": 2784,
+      "period_stars": 3,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools",
@@ -2084,21 +2078,21 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 11,
-          "period_stars": 7
+          "rank": 9,
+          "period_stars": 3
         }
       ],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-26"
     },
     "apache/seatunnel": {
       "name": "apache/seatunnel",
       "url": "https://github.com/apache/seatunnel",
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
-      "stars": 9887,
-      "forks": 2508,
-      "period_stars": 3,
+      "stars": 9907,
+      "forks": 2523,
+      "period_stars": 2,
       "categories": [
         "Vision, Speech & Multimodal AI"
       ],
@@ -2106,12 +2100,12 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 20,
-          "period_stars": 3
+          "rank": 6,
+          "period_stars": 2
         }
       ],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-26"
     },
     "kestra-io/kestra": {
       "name": "kestra-io/kestra",
@@ -2162,9 +2156,9 @@
       "url": "https://github.com/chrisryugj/kordoc",
       "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
       "language": "TypeScript",
-      "stars": 3222,
-      "forks": 560,
-      "period_stars": 8,
+      "stars": 3411,
+      "forks": 598,
+      "period_stars": 9,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2172,12 +2166,12 @@
         {
           "language": "typescript",
           "period": "daily",
-          "rank": 17,
-          "period_stars": 8
+          "rank": 16,
+          "period_stars": 9
         }
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-26"
     },
     "jiwoochris/artex-global": {
       "name": "jiwoochris/artex-global",
@@ -2322,9 +2316,9 @@
       "url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
-      "stars": 39875,
-      "forks": 5730,
-      "period_stars": 61,
+      "stars": 40049,
+      "forks": 5764,
+      "period_stars": 48,
       "categories": [
         "LLMs & Generative AI",
         "Retrieval, Vectors & Model Infrastructure"
@@ -2333,12 +2327,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 5,
-          "period_stars": 61
+          "rank": 10,
+          "period_stars": 48
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-26"
     },
     "samber/cc-skills-golang": {
       "name": "samber/cc-skills-golang",
@@ -2389,29 +2383,23 @@
       "url": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 99468,
-      "forks": 26733,
-      "period_stars": 55,
+      "stars": 99616,
+      "forks": 26835,
+      "period_stars": 58,
       "categories": [
         "LLMs & Generative AI",
         "Retrieval, Vectors & Model Infrastructure"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 8,
-          "period_stars": 55
-        },
-        {
           "language": "python",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 55
+          "rank": 9,
+          "period_stars": 58
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     "shubhamsaboo/awesome-llm-apps": {
       "name": "Shubhamsaboo/awesome-llm-apps",
@@ -2486,9 +2474,9 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 170613,
-      "forks": 17768,
-      "period_stars": 1251,
+      "stars": 172044,
+      "forks": 17890,
+      "period_stars": 1962,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -2496,18 +2484,18 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 1,
-          "period_stars": 1251
+          "rank": 5,
+          "period_stars": 1962
         },
         {
           "language": "python",
           "period": "daily",
-          "rank": 1,
-          "period_stars": 1251
+          "rank": 2,
+          "period_stars": 1962
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "usestrix/strix": {
       "name": "usestrix/strix",
@@ -2671,29 +2659,23 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 211838,
-      "forks": 13759,
-      "period_stars": 3035,
+      "stars": 213912,
+      "forks": 13930,
+      "period_stars": 2825,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 6,
-          "period_stars": 3035
-        },
-        {
           "language": "typescript",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 3035
+          "rank": 8,
+          "period_stars": 2825
         }
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "flyhero/antumi": {
       "name": "flyhero/antumi",
@@ -3366,9 +3348,9 @@
       "url": "https://github.com/WorldFlowAI/everything-claude-code",
       "description": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
       "language": "JavaScript",
-      "stars": 7309,
-      "forks": 1073,
-      "period_stars": 60,
+      "stars": 7859,
+      "forks": 1148,
+      "period_stars": 45,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -3377,12 +3359,12 @@
         {
           "language": "javascript",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 60
+          "rank": 8,
+          "period_stars": 45
         }
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-26"
     },
     "elizaos/eliza": {
       "name": "elizaOS/eliza",
@@ -3411,9 +3393,9 @@
       "url": "https://github.com/apache/doris",
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
-      "stars": 16351,
-      "forks": 4076,
-      "period_stars": 7,
+      "stars": 16356,
+      "forks": 4078,
+      "period_stars": 9,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -3421,12 +3403,12 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 4,
-          "period_stars": 7
+          "rank": 10,
+          "period_stars": 9
         }
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "damrsn/neuralnote": {
       "name": "DamRsn/NeuralNote",
@@ -3475,11 +3457,11 @@
     "cheaper-inference/omniroute": {
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
-      "stars": 92691,
-      "forks": 14621,
-      "period_stars": 221,
+      "stars": 96505,
+      "forks": 15452,
+      "period_stars": 277,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -3489,11 +3471,11 @@
           "language": "typescript",
           "period": "daily",
           "rank": 7,
-          "period_stars": 221
+          "period_stars": 277
         }
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-26"
     },
     "codebuffai/freebuff": {
       "name": "CodebuffAI/freebuff",
@@ -3791,9 +3773,9 @@
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
-      "stars": 50364,
-      "forks": 4185,
-      "period_stars": 53,
+      "stars": 50383,
+      "forks": 4193,
+      "period_stars": 30,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -3801,12 +3783,12 @@
         {
           "language": "c",
           "period": "daily",
-          "rank": 13,
-          "period_stars": 53
+          "rank": 9,
+          "period_stars": 30
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "nrwl/nx": {
       "name": "nrwl/nx",
@@ -4505,9 +4487,9 @@
       "url": "https://github.com/bex-co/bex",
       "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
       "language": "Go",
-      "stars": 1935,
-      "forks": 179,
-      "period_stars": 90,
+      "stars": 2433,
+      "forks": 218,
+      "period_stars": 138,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -4515,12 +4497,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 3,
-          "period_stars": 90
+          "rank": 11,
+          "period_stars": 138
         }
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-26"
     },
     "google/ax": {
       "name": "google/ax",
@@ -4994,9 +4976,9 @@
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 50556,
-      "forks": 4786,
-      "period_stars": 265,
+      "stars": 52378,
+      "forks": 5006,
+      "period_stars": 344,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -5006,11 +4988,11 @@
           "language": "go",
           "period": "daily",
           "rank": 13,
-          "period_stars": 265
+          "period_stars": 344
         }
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-26"
     },
     "gentleman-programming/engram": {
       "name": "Gentleman-Programming/engram",
@@ -5374,9 +5356,9 @@
       "url": "https://github.com/router-for-me/CLIProxyAPI",
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "language": "Go",
-      "stars": 61166,
-      "forks": 9367,
-      "period_stars": 63,
+      "stars": 61316,
+      "forks": 9385,
+      "period_stars": 58,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -5385,12 +5367,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 9,
-          "period_stars": 63
+          "rank": 14,
+          "period_stars": 58
         }
       ],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-26"
     },
     "gaurav-gosain/tuios": {
       "name": "Gaurav-Gosain/tuios",
@@ -5668,9 +5650,9 @@
       "url": "https://github.com/awslabs/aidlc-workflows",
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
-      "stars": 7344,
-      "forks": 1285,
-      "period_stars": 415,
+      "stars": 7466,
+      "forks": 1301,
+      "period_stars": 114,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -5678,12 +5660,12 @@
         {
           "language": "typescript",
           "period": "daily",
-          "rank": 9,
-          "period_stars": 415
+          "rank": 5,
+          "period_stars": 114
         }
       ],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "davidondrej/cloudroom": {
       "name": "davidondrej/cloudroom",
@@ -7253,9 +7235,9 @@
       "url": "https://github.com/BerriAI/litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stars": 65858,
-      "forks": 14392,
-      "period_stars": 75,
+      "stars": 66109,
+      "forks": 14429,
+      "period_stars": 271,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools",
@@ -7265,18 +7247,18 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 11,
-          "period_stars": 75
+          "rank": 12,
+          "period_stars": 271
         },
         {
           "language": "python",
           "period": "daily",
-          "rank": 6,
-          "period_stars": 75
+          "rank": 4,
+          "period_stars": 271
         }
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "0x4m4/hexstrike-ai": {
       "name": "0x4m4/hexstrike-ai",
@@ -7848,9 +7830,9 @@
       "url": "https://github.com/strelov1/freehire",
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "language": "Go",
-      "stars": 4159,
-      "forks": 446,
-      "period_stars": 42,
+      "stars": 4180,
+      "forks": 448,
+      "period_stars": 23,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -7858,12 +7840,12 @@
         {
           "language": "go",
           "period": "daily",
-          "rank": 6,
-          "period_stars": 42
+          "rank": 8,
+          "period_stars": 23
         }
       ],
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "nofxaios/nofx": {
       "name": "NoFxAiOS/nofx",
@@ -7914,9 +7896,9 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 10480,
-      "forks": 976,
-      "period_stars": 986,
+      "stars": 11870,
+      "forks": 1095,
+      "period_stars": 1504,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -7925,18 +7907,18 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 7,
-          "period_stars": 986
+          "rank": 6,
+          "period_stars": 1504
         },
         {
           "language": "python",
           "period": "daily",
-          "rank": 4,
-          "period_stars": 986
+          "rank": 3,
+          "period_stars": 1504
         }
       ],
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "livekit/agents": {
       "name": "livekit/agents",
@@ -8600,9 +8582,9 @@
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars": 29779,
-      "forks": 6813,
-      "period_stars": 14,
+      "stars": 30400,
+      "forks": 6853,
+      "period_stars": 69,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -8611,18 +8593,18 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 1,
-          "period_stars": 14
+          "rank": 4,
+          "period_stars": 69
         },
         {
           "language": "python",
           "period": "daily",
           "rank": 1,
-          "period_stars": 14
+          "period_stars": 69
         }
       ],
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     "pingcap/tidb": {
       "name": "pingcap/tidb",
@@ -8786,9 +8768,9 @@
       "url": "https://github.com/google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars": 9631,
-      "forks": 606,
-      "period_stars": 560,
+      "stars": 10340,
+      "forks": 642,
+      "period_stars": 870,
       "categories": [
         "LLMs & Generative AI"
       ],
@@ -8797,17 +8779,17 @@
           "language": "all",
           "period": "daily",
           "rank": 2,
-          "period_stars": 560
+          "period_stars": 870
         },
         {
           "language": "javascript",
           "period": "daily",
           "rank": 1,
-          "period_stars": 560
+          "period_stars": 870
         }
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "f/prompts.chat": {
       "name": "f/prompts.chat",
@@ -8836,9 +8818,9 @@
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
-      "stars": 9951,
-      "forks": 588,
-      "period_stars": 118,
+      "stars": 10308,
+      "forks": 613,
+      "period_stars": 294,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -8846,12 +8828,12 @@
         {
           "language": "all",
           "period": "daily",
-          "rank": 16,
-          "period_stars": 118
+          "rank": 9,
+          "period_stars": 294
         }
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "thysrael/horizon": {
       "name": "Thysrael/Horizon",
@@ -8976,9 +8958,9 @@
       "url": "https://github.com/open-gsd/gsd-core",
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
-      "stars": 12581,
-      "forks": 928,
-      "period_stars": 32,
+      "stars": 12613,
+      "forks": 932,
+      "period_stars": 42,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -8987,21 +8969,21 @@
         {
           "language": "javascript",
           "period": "daily",
-          "rank": 9,
-          "period_stars": 32
+          "rank": 7,
+          "period_stars": 42
         }
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "conorbronsdon/avoid-ai-writing": {
       "name": "conorbronsdon/avoid-ai-writing",
       "url": "https://github.com/conorbronsdon/avoid-ai-writing",
       "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
       "language": "JavaScript",
-      "stars": 7037,
-      "forks": 598,
-      "period_stars": 137,
+      "stars": 7060,
+      "forks": 603,
+      "period_stars": 38,
       "categories": [
         "LLMs & Generative AI",
         "AI Agents & Developer Tools"
@@ -9010,12 +8992,12 @@
         {
           "language": "javascript",
           "period": "daily",
-          "rank": 10,
-          "period_stars": 137
+          "rank": 3,
+          "period_stars": 38
         }
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "k4yt3x/video2x": {
       "name": "k4yt3x/video2x",
@@ -9044,9 +9026,9 @@
       "url": "https://github.com/islandmed/SculptForge",
       "description": "Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.",
       "language": "C++",
-      "stars": 919,
-      "forks": 123,
-      "period_stars": 16,
+      "stars": 927,
+      "forks": 124,
+      "period_stars": 6,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -9054,21 +9036,21 @@
         {
           "language": "c++",
           "period": "daily",
-          "rank": 14,
-          "period_stars": 16
+          "rank": 8,
+          "period_stars": 6
         }
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "makecindy/cindy": {
       "name": "makecindy/cindy",
       "url": "https://github.com/makecindy/cindy",
       "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
       "language": "TypeScript",
-      "stars": 11535,
-      "forks": 1618,
-      "period_stars": 74,
+      "stars": 11585,
+      "forks": 1626,
+      "period_stars": 61,
       "categories": [
         "AI Agents & Developer Tools"
       ],
@@ -9076,12 +9058,12 @@
         {
           "language": "typescript",
           "period": "daily",
-          "rank": 6,
-          "period_stars": 74
+          "rank": 10,
+          "period_stars": 61
         }
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "melgarafael/deskcommcrm": {
       "name": "melgarafael/DeskcommCRM",
@@ -9148,6 +9130,186 @@
       ],
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25"
+    },
+    "ccch1mneyyy/dsh-go": {
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 78366,
+      "forks": 3263,
+      "period_stars": 2375,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 1,
+          "period_stars": 2375
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "danielmiessler/fabric": {
+      "name": "danielmiessler/Fabric",
+      "url": "https://github.com/danielmiessler/Fabric",
+      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "language": "Go",
+      "stars": 45024,
+      "forks": 4445,
+      "period_stars": 11,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "go",
+          "period": "daily",
+          "rank": 15,
+          "period_stars": 11
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "nv-tlabs/kimodo": {
+      "name": "nv-tlabs/kimodo",
+      "url": "https://github.com/nv-tlabs/kimodo",
+      "description": "Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.",
+      "language": "Python",
+      "stars": 4827,
+      "forks": 521,
+      "period_stars": 28,
+      "categories": [
+        "Vision, Speech & Multimodal AI"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 8,
+          "period_stars": 28
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "sergebulaev/linkedin-skills": {
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 6859,
+      "forks": 1096,
+      "period_stars": 33,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 11,
+          "period_stars": 33
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "tencentcloud/octop": {
+      "name": "TencentCloud/Octop",
+      "url": "https://github.com/TencentCloud/Octop",
+      "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+      "language": "Python",
+      "stars": 14032,
+      "forks": 1976,
+      "period_stars": 48,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 16,
+          "period_stars": 48
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "future-agi/future-agi": {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "stars": 5939,
+      "forks": 789,
+      "period_stars": 1180,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 17,
+          "period_stars": 1180
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "lemomo-ai/lemo-opuscar": {
+      "name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "stars": 33381,
+      "forks": 4410,
+      "period_stars": 369,
+      "categories": [
+        "LLMs & Generative AI",
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "javascript",
+          "period": "daily",
+          "rank": 9,
+          "period_stars": 369
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "alibaba/nacos": {
+      "name": "alibaba/nacos",
+      "url": "https://github.com/alibaba/nacos",
+      "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
+      "language": "Java",
+      "stars": 33607,
+      "forks": 13274,
+      "period_stars": 6,
+      "categories": [
+        "AI Agents & Developer Tools"
+      ],
+      "sources": [
+        {
+          "language": "java",
+          "period": "daily",
+          "rank": 15,
+          "period_stars": 6
+        }
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     }
   }
 }
